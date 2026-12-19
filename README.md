@@ -6,7 +6,7 @@
 
 Custom button · Record & Playback · Global hotkeys · Random offsets
 
-[![Download Auto Clicker](https://img.shields.io/badge/%E2%AC%87_Download-AutoClicker.exe-2ea44f?style=for-the-badge)](https://github.com/Salman-Al-Arafat/AutoClicker-PC/releases/latest/download/AutoClicker.exe)
+[![Download Auto Clicker](https://img.shields.io/badge/%E2%AC%87_Download-AutoClicker--v1.6.8.exe-2ea44f?style=for-the-badge)](https://github.com/Salman-Al-Arafat/AutoClicker-PC/releases/download/v1.6.8/AutoClicker-v1.6.8.exe)
 
 ![platform](https://img.shields.io/badge/platform-Windows-blue)
 ![version](https://img.shields.io/badge/version-1.6.8-blue)
@@ -21,7 +21,7 @@ Custom button · Record & Playback · Global hotkeys · Random offsets
 
 ## ⬇️ Download
 
-**[Download AutoClicker.exe](https://github.com/Salman-Al-Arafat/AutoClicker-PC/releases/latest/download/AutoClicker.exe)** — a single portable file (~486 KB). No installer, no setup, no settings file created anywhere; every launch starts from clean defaults.
+**[Download AutoClicker-v1.6.8.exe](https://github.com/Salman-Al-Arafat/AutoClicker-PC/releases/download/v1.6.8/AutoClicker-v1.6.8.exe)** — a single portable file (~486 KB). No installer, no setup, no settings file created anywhere; every launch starts from clean defaults.
 
 > Windows may show a SmartScreen prompt for unsigned apps — choose **More info → Run anyway**.
 
