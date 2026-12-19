@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🖱️ Auto Clicker
+# 🖱️ AutoClicker PC
 
 **Portable Windows auto clicker — no installation, just double-click and go.**
 
