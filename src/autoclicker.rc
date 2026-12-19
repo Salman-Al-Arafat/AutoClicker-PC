@@ -1,0 +1,27 @@
+1 24 "autoclicker.manifest"
+1 ICON "autoclicker.ico"
+1 VERSIONINFO
+FILEVERSION 1,6,5,0
+PRODUCTVERSION 1,6,5,0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "CompanyName", "Salman Al Arafat"
+   VALUE "FileDescription", "Auto Clicker - portable mouse and keyboard automation"
+   VALUE "FileVersion", "1.6.8.0"
+   VALUE "InternalName", "AutoClicker"
+   VALUE "OriginalFilename", "AutoClicker.exe"
+   VALUE "ProductName", "Auto Clicker"
+   VALUE "ProductVersion", "1.6.8.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END
+101 RCDATA "Inter-Regular.ttf"
+102 RCDATA "Inter-SemiBold.ttf"
+103 RCDATA "Inter-Bold.ttf"

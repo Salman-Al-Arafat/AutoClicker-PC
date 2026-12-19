@@ -1,0 +1,17 @@
+# Build output
+*.exe
+*.o
+*.res
+
+# Embedded assets (download separately, see README)
+*.ttf
+autoclicker.ico
+
+# Recordings
+*.acrec
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
