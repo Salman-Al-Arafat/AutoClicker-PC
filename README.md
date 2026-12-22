@@ -25,6 +25,14 @@ Custom button · Record & Playback · Global hotkeys · Random offsets
 
 > Windows may show a SmartScreen prompt for unsigned apps — choose **More info → Run anyway**.
 
+## 📸 Screenshots
+
+![AutoClicker screenshots](screenshots/combined.png)
+
+| Auto Clicker | Record & Play | Custom Button |
+|---|---|---|
+| ![Auto Clicker](screenshots/01-auto-clicker.png) | ![Record & Play](screenshots/02-record-and-play.png) | ![Custom Button](screenshots/03-custom-button.png) |
+
 ## ✨ Features
 
 ### Auto Clicker
